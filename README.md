@@ -4,6 +4,6 @@ MSc student in **Electrical and Computer Engineering** at **ISEP** (Porto, Portu
 
 Currently researching **Infrastructure Location and Charging Planning for Electric Buses in Intercity Transport Networks**
 
-**Tech Stack:** Java | Kotlin | VHDL | MySQL | Shell | C | Python | LaTeX | Git | HTML .
+**Languages:** Java | Kotlin | VHDL | MySQL | Shell | C | Python | LaTeX | Git | HTML
 
 **Contact:** junqueiradeveduardo@gmail.com
